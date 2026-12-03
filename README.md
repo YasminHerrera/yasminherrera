@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=yasminherrera&layout=normal&langs_count=8)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=yasminherrera&layout=compact&langs_count=8&card_width=500&hide_border=true&theme=transparent&title_color=24292f&text_color=24292f)
 
 <code><img height="20" src="https://www.jenkins.io/images/logos/worldwide/worldwide.png"></code>
 <code><img height="20" src="https://raw.githubusercontent.com/YasminHerrera/icons/master/images/git.svg"></code>
